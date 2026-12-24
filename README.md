@@ -6,7 +6,7 @@
 
 **[Tải bản mới nhất cho Windows](https://github.com/wwenrr/clipantry-releases/releases/latest)**: chọn file `Clipantry-Setup-….exe`.
 
-Cần Windows 10 hoặc 11, bản 64-bit.
+Cần Windows 10 hoặc 11, bản 64-bit. Hiện chưa có bản cho macOS.
 
 ## Cài đặt
 
