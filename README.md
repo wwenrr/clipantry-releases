@@ -4,21 +4,38 @@
 
 ## Tải về
 
-**[Tải bản mới nhất cho Windows](https://github.com/wwenrr/clipantry-releases/releases/latest)**: chọn file `Clipantry-Setup-….exe`.
+Vào **[trang bản mới nhất](https://github.com/wwenrr/clipantry-releases/releases/latest)** rồi chọn đúng file trong mục Assets:
 
-Cần Windows 10 hoặc 11, bản 64-bit. Hiện chưa có bản cho macOS.
+| Máy | File |
+|---|---|
+| Windows 10, 11 (64-bit) | `Clipantry-Setup-….exe` |
+| Mac chip Apple (M1 trở lên) | `Clipantry-…-arm64.dmg` |
+| Mac chip Intel | `Clipantry-…-x64.dmg` |
 
-## Cài đặt
-
-1. Mở file vừa tải. App tự cài và tự mở, có biểu tượng ngoài màn hình.
-2. Nếu Windows hiện "Windows protected your PC": bấm **More info**, rồi **Run anyway**. Cảnh báo này hiện vì file cài chưa có chữ ký số.
+Không rõ Mac dùng chip gì: bấm biểu tượng Apple góc trên bên trái, chọn **About This Mac**, xem dòng **Chip** hoặc **Processor**.
 
 Chỉ tải file cài từ trang này.
 
+## Cài trên Windows
+
+1. Mở file vừa tải. App tự cài và tự mở, có biểu tượng ngoài màn hình.
+2. Nếu Windows hiện "Windows protected your PC": bấm **More info**, rồi **Run anyway**.
+
+## Cài trên Mac
+
+1. Mở file `.dmg`, kéo **Clipantry** vào **Applications**.
+2. Mở Clipantry trong Applications. Lần đầu máy sẽ báo không xác minh được app: bấm **Done**.
+3. Vào **System Settings → Privacy & Security**, kéo xuống dòng nói về Clipantry, bấm **Open Anyway** rồi nhập mật khẩu máy. Chỉ cần làm một lần cho mỗi bản.
+
+Các cảnh báo trên hiện vì file cài chưa có chữ ký số.
+
 ## Cập nhật
 
-App tự kiểm tra và tự tải bản mới. Tải xong sẽ có nút **Cập nhật** trên thanh đầu trang. Key và dự án được giữ nguyên.
+App tự kiểm tra bản mới. Key và dự án được giữ nguyên.
+
+- **Windows:** app tự tải, xong sẽ hiện nút **Cập nhật** trên thanh đầu trang.
+- **Mac:** app hiện nút **Tải bản mới**. Tải file `.dmg`, kéo vào Applications và chọn **Replace**.
 
 ## Phần mềm kèm theo
 
-File cài có kèm FFmpeg 6.1.1 (GPLv3, [mã nguồn](https://ffmpeg.org/releases/ffmpeg-6.1.1.tar.xz), [bản dựng](https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1)), Chrome Headless Shell và MediaPipe (Apache-2.0). Giấy phép nằm trong thư mục cài đặt.
+File cài có kèm FFmpeg (GPLv3), bản dựng và nguồn mã liệt kê tại [ffmpeg-static b6.1.1](https://github.com/eugeneware/ffmpeg-static/releases/tag/b6.1.1). Mã nguồn: [6.1.1](https://ffmpeg.org/releases/ffmpeg-6.1.1.tar.xz) cho Windows và Mac Intel, [6.0](https://ffmpeg.org/releases/ffmpeg-6.0.tar.xz) cho Mac chip Apple. Ngoài ra có Chrome Headless Shell và MediaPipe (Apache-2.0). Giấy phép nằm trong thư mục cài đặt.
