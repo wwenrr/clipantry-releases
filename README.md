@@ -9,10 +9,12 @@ Vào **[trang bản mới nhất](https://github.com/wwenrr/clipantry-releases/r
 | Máy | File |
 |---|---|
 | Windows 10, 11 (64-bit) | `Clipantry-Setup-….exe` |
-| Mac chip Apple (M1 trở lên) | `Clipantry-…-arm64.dmg` |
-| Mac chip Intel | `Clipantry-…-x64.dmg` |
+| Mac chip Apple (M1 trở lên), macOS 13 trở lên | `Clipantry-…-arm64.dmg` |
+| Mac chip Intel, macOS 13 trở lên | `Clipantry-…-x64.dmg` |
 
 Không rõ Mac dùng chip gì: bấm biểu tượng Apple góc trên bên trái, chọn **About This Mac**, xem dòng **Chip** hoặc **Processor**.
+
+Mac còn ở macOS 11 hoặc 12: dùng [bản 1.0.0](https://github.com/wwenrr/clipantry-releases/releases/tag/v1.0.0), các bản sau không mở được. Bản này không có các bản vá bảo mật từ 1.0.1 trở đi, nên cập nhật macOS nếu máy hỗ trợ.
 
 Chỉ tải file cài từ trang này.
 
